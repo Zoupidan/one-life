@@ -190,7 +190,8 @@ python agent.py --run-dir runs/auto --resume
 | `protocol/captures/` | 4 组真实 `/live` 应答快照（已去 token）及对应渲染观察：开局、决定、重心、结束 |
 | `probe/` | 早期金钥获取的原始探测产物，含邮箱凭据；已忽略，请勿提交、分享或公开 |
 | `runs/` | 本地运行产物（`session.json` 含封存 token、`turns.jsonl`）；`*.session.json` 已忽略，勿提交或分享 |
-| `.gitignore` | 忽略 `.key`、`.one-life-mail*.json`、`*.session.json`、`probe/`、缓存与虚拟环境 |
+| `.github/workflows/pages.yml` | 推送时把 `life/index.html`（连同纯文本全集）发布到 GitHub Pages：<https://zoupidan.github.io/one-life/> |
+| `.gitignore` · `.gitattributes` | 忽略 `.key`、`.one-life-mail*.json`、`*.session.json`、`probe/`、`runs/`、`.workbuddy/` 与缓存；统一 LF 行尾、PNG 二进制 |
 | `LICENSE` | MIT 许可（代码）与 1in8b Engine 内容权利归属说明 |
 | `README.md` | 本文件 |
 
@@ -342,4 +343,4 @@ A：代码是 MIT，可用于商业项目；但引擎内容与 API 受 1in8b 条
 
 ## 许可
 
-本项目代码采用 MIT 许可，见 [`LICENSE`](LICENSE)。`life/` 下的记录文本及所有由 1in8b Engine 生成的内容归 **1in8b Engine (1in8b.life)** 所有并署名，适用其 API 条款。
+本项目代码与自写文档采用 MIT 许可，见 [`LICENSE`](LICENSE)。该许可**不覆盖** `protocol/` 下的引擎协议、官方文档与目录快照，也不覆盖 `life/` 下的记录文本及任何由 1in8b Engine 生成的内容——这些内容归 **1in8b Engine (1in8b.life)** 所有并署名，适用其 API 条款（<https://1in8b.life/en/api/#terms>）。
