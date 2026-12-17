@@ -1,0 +1,13 @@
+# 凭据：永不提交、永不外发
+.key
+.one-life-mail*.json
+*.session.json
+probe/
+
+# 本地运行产物、工具目录与缓存
+runs/
+.workbuddy/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

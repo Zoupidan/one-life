@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "api": "1in8b-engine",
+  "version": "v1",
+  "status": "beta",
+  "kind": "live",
+  "engine": "0.12.3",
+  "simulated": "simulated lives that follow real statistics: not real people, records, measurements or forecasts",
+  "docs": "https://1in8b.life/en/api/",
+  "terms": "https://1in8b.life/en/api/#terms",
+  "credit": "1in8b Engine (1in8b.life)",
+  "tier": "free"
+ },
+ "state": {
+  "age": 102,
+  "year": 2128,
+  "country": "KOR",
+  "place": "village",
+  "job": "retired",
+  "working": false,
+  "income_ppp": 12017,
+  "income_percentile": 0.022,
+  "net_worth_ppp": 377430,
+  "health": 35,
+  "happiness": 64,
+  "knowledge": 30,
+  "bonds": 60,
+  "education": "university",
+  "in_school": false,
+  "partnered": false,
+  "married": false,
+  "children": 0,
+  "electricity_at_home": true,
+  "name": "李道允",
+  "sex": "M",
+  "born_in": "KOR",
+  "born_year": 2026,
+  "city": null,
+  "job_name": "退休",
+  "home_owned": false,
+  "abroad": false,
+  "refugee": false,
+  "partner": null,
+  "kids": [],
+  "mother": {
+   "alive": false,
+   "age": null,
+   "job": null,
+   "at_home": false
+  },
+  "father": {
+   "alive": false,
+   "age": null,
+   "job": null,
+   "at_home": false
+  },
+  "siblings": [],
+  "household": {
+   "size": 1,
+   "with": {
+    "mother": false,
+    "father": false,
+    "stepfather": false,
+    "partner": false,
+    "other_wife": false,
+    "siblings": 0,
+    "children": 0,
+    "stepchildren": 0
+   }
+  },
+  "who": {
+   "faith": "muslim",
+   "group": null,
+   "orientation": "asexual",
+   "disability": [],
+   "caste": null
+  }
+ },
+ "events": [
+  [
+   96,
+   "抉擇：住進安養院，把房子賣掉"
+  ],
+  [
+   96,
+   "你住進了安養院。一開始很陌生，但有人為你張羅三餐和用藥。你決定賣掉住了多年的房子，貼補安養院的費用。（+267萬元） 為這個家投入的錢，總共約276萬元。"
+  ],
+  [
+   96,
+   "全球經濟又陷入衰退。有人失業的消息接連傳來。",
+   "過去60年來，已開發國家的經濟大約每10年陷入一次衰退，而各國每年發生金融危機的機率約為2%（IMF；Laeven·Valencia 2018）"
+  ],
+  [
+   97,
+   "你坐在窗邊的位子，看著季節更替。"
+  ],
+  [
+   97,
+   "老朋友承賢離開了人世。年輕時一起走過的朋友們，如今都已不在身邊了。"
+  ],
+  [
+   98,
+   "你和鄰居們一起度過了農曆新年。"
+  ],
+  [
+   100,
+   "100歲。同一年在韓國出生的男孩，約有2%至今仍活著。"
+  ],
+  [
+   100,
+   "你在安養院和智宥成了朋友。你們每天一起散步。"
+  ],
+  [
+   101,
+   "定期檢查及早發現了攝護腺癌。你開始接受手術和治療。（−84,670元）",
+   "胃鏡篩檢讓死於胃癌的風險降低了47%（韓國國家癌症篩檢計畫，Jun等人 2017）。乳房攝影篩檢能讓接受篩檢的女性乳癌死亡減少約40%（IARC 2016）"
+  ],
+  [
+   102,
+   "治療結束了。現在你定期回診檢查。"
+  ],
+  [
+   102,
+   "102歲，因衰老走完了一生。"
+  ]
+ ],
+ "met": [
+  {
+   "age": 96,
+   "year": 2122,
+   "kind": "economic_crisis"
+  }
+ ],
+ "ended": true,
+ "death": {
+  "age": 102,
+  "cause": "ocd",
+  "where": "KOR"
+ },
+ "usage": {
+  "month": "2026-12",
+  "unit": "life units",
+  "used": 57,
+  "quota": 2000,
+  "this_call": 1
+ }
+}

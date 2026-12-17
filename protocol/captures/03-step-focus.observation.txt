@@ -1,0 +1,71 @@
+=== 1in8b 人生模拟 · 文本观察 === | 第 2 步 | 进行中 | engine 0.12.3 | 本月已用 4/2000 单位 | 本次 1 单位 | 累计推进 2 步
+说明: simulated lives that follow real statistics: not real people, records, measurements or forecasts
+
+【当前状态】
+  姓名: 張俊宇
+  性别: 男
+  年龄: 7
+  年份: 2033
+  出生年: 2026
+  出生国: KOR
+  国家/地区: KOR
+  城市: 蔚山
+  居住地(城/乡): 城镇
+  工作代码: student
+  工作: 學生
+  在工作: 否
+  在上学: 是
+  年收入(PPP$): 0
+  净财富(PPP$): 0
+  健康: 87
+  幸福: 77
+  知识: 52
+  羁绊: 67
+  教育: 未上学（none）
+  有伴侣: 否
+  已婚: 否
+  子女数: 0
+  母亲: alive=是；age=36；job=homemaker；at_home=是
+  父亲: alive=是；age=38；job=finance；at_home=是
+  兄弟姐妹: age=5；sex=F；older=否；at_home=是、age=3；sex=F；older=否；at_home=是
+  同住家庭: size=5；with=mother=是；father=是；stepfather=否；partner=否；other_wife=否；siblings=2；children=0；stepchildren=0
+  身份: faith=none；group=—；orientation=—；disability=—；caste=—
+  家里有电: 是
+  有自己的住房: 否
+  居住在国外: 否
+  难民身份: 否
+
+【自上次行动以来发生的事】
+  [年龄 5] 逢年過節，全家人都聚到爺爺家。
+  [年龄 5] 賽跑時，你總是第一個衝過終點。（綜合雙胞胎研究來看，人的各種特質大致一半是天生的，一半是在成長中形成的（Polderman等人 2015））
+  [年龄 6] 每當大人問你長大想做什麼，你總是回答要當工程師。
+  [年龄 6] 睿俊和你成了最要好的朋友。
+  [年龄 6] 你模仿棒球選手的樣子玩耍。
+  [年龄 7] 你上小學了。
+  [年龄 7] 父母把紅包塞給老師之後，老師看你的眼神就不一樣了。不知為何，你心裡並不踏實。（在韓國，使用公立學校的人中有11%表示過去一年曾行賄（國際透明組織 全球貪腐趨勢指標 2020））
+
+【等待你的决定】
+  决定卡: hobby
+  问题: 找到喜歡的事
+  关于: 你想到了幾件空閒時想試試看的事。
+  选项（把 key 填进 choose）:
+  - key="screen" | 看韓劇 | 备注: 幸福+ 健康−
+  - key="sp_baseball" | 棒球 | 备注: 幸福+ 健康+ 人際關係+
+  - key="sp_football" | 足球 | 备注: 幸福+ 健康+ 人際關係+
+  - key="none" | 還沒有特別喜歡的事
+
+【年度重心 focus（可选，填 key）】
+  当前: help
+  - key="study" | 讀書 | does=知識↑ 幸福↓
+  - key="play" | 朋友·玩耍 | does=人際關係↑ 幸福↑
+  - key="help" | 幫忙家裡 | does=家人↑ 知識稍↓
+  - key="sport" | 運動 | does=健康↑ 運動類興趣技能↑
+  - key="hobby" | 興趣 | does=幸福↑ 興趣技能↑
+
+【支出表 sheet（可选，把 id 放进 buy 数组）】
+  - id="dinner" | 和家人朋友聚餐·送禮 | does=人際關係 +4 · 幸福 +2；price_ppp=1217；can=否；why=錢不夠
+
+【输出要求】只输出一个 JSON 对象，不要输出别的文字：
+  {"choose":"选项 key（有待决事项且要自己选时填）", "focus":"年度重心 key（可选）", "buy":["支出表 id（可选）"], "until":"decision"}
+  until: "decision"=推进到下一个决定（默认）；"year"=推进到下一个生日（途中遇决定会停下）；年龄数字=推进到该年龄（一次最多25年，途中决定由默认政策处理）。
+  也可以只送 {"view":true} 查看当前状态（不推进、不计费）。可以在 JSON 里加 "say" 写一句角色内心话，不会发给游戏。

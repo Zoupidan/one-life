@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "api": "1in8b-engine",
+  "version": "v1",
+  "status": "beta",
+  "kind": "live",
+  "engine": "0.12.3",
+  "simulated": "simulated lives that follow real statistics: not real people, records, measurements or forecasts",
+  "docs": "https://1in8b.life/en/api/",
+  "terms": "https://1in8b.life/en/api/#terms",
+  "credit": "1in8b Engine (1in8b.life)",
+  "tier": "free"
+ },
+ "state": {
+  "age": 2,
+  "year": 2028,
+  "country": "KOR",
+  "place": "town",
+  "job": "student",
+  "working": false,
+  "income_ppp": 0,
+  "income_percentile": null,
+  "net_worth_ppp": 0,
+  "health": 81,
+  "happiness": 69,
+  "knowledge": 48,
+  "bonds": 54,
+  "education": "none",
+  "in_school": false,
+  "partnered": false,
+  "married": false,
+  "children": 0,
+  "electricity_at_home": true,
+  "name": "張俊宇",
+  "sex": "M",
+  "born_in": "KOR",
+  "born_year": 2026,
+  "city": "蔚山",
+  "job_name": "學生",
+  "home_owned": false,
+  "abroad": false,
+  "refugee": false,
+  "partner": null,
+  "kids": [],
+  "mother": {
+   "alive": true,
+   "age": 31,
+   "job": "homemaker",
+   "at_home": true
+  },
+  "father": {
+   "alive": true,
+   "age": 33,
+   "job": "finance",
+   "at_home": true
+  },
+  "siblings": [],
+  "household": {
+   "size": 3,
+   "with": {
+    "mother": true,
+    "father": true,
+    "stepfather": false,
+    "partner": false,
+    "other_wife": false,
+    "siblings": 0,
+    "children": 0,
+    "stepchildren": 0
+   }
+  },
+  "who": {
+   "faith": "none",
+   "group": null,
+   "orientation": null,
+   "disability": [],
+   "caste": null
+  }
+ },
+ "events": [
+  [
+   0,
+   "你接種了基本疫苗（DTP·麻疹）。",
+   "2023年，全球84%的嬰兒完成了三劑DTP疫苗接種（WHO·UNICEF）"
+  ],
+  [
+   1,
+   "1歲。同一年在韓國出生的男孩，幾乎所有人至今都還活著。"
+  ],
+  [
+   1,
+   "你和家人一起度過了農曆新年。"
+  ],
+  [
+   1,
+   "你邁出了第一步。走了兩三步就跌坐下來，大家還是歡呼起來。"
+  ],
+  [
+   2,
+   "你玩泥巴，把衣服弄得髒兮兮的。"
+  ]
+ ],
+ "met": [],
+ "ended": false,
+ "decision": {
+  "id": "temper",
+  "question": "兩歲，第一次見到的客人",
+  "about": "俊宇現在已經走得很穩了。第一次見到的客人來到家裡，這個孩子會先做什麼呢？選了哪一邊，孩子的氣質就會往那邊偏一些；這樣的經驗一點一滴累積，到五歲左右就會大致定型。",
+  "fact": "氣質由天生的部分和成長中的經歷共同塑造。綜合雙胞胎研究，人格差異約有40%可以由遺傳解釋（Vukasović & Bratko 2015）",
+  "choices": [
+   {
+    "key": "cur",
+    "label": "把客人的包包和鞋子仔細看了好一陣子",
+    "note": null
+   },
+   {
+    "key": "act",
+    "label": "在客人面前跑來跑去",
+    "note": null
+   },
+   {
+    "key": "warm",
+    "label": "走到客人身邊，把手上的東西遞給對方",
+    "note": null
+   },
+   {
+    "key": "grit",
+    "label": "堅持要自己打開客人帶來的包裹，一直努力到最後",
+    "note": null
+   }
+  ]
+ },
+ "focus": {
+  "now": null,
+  "options": []
+ },
+ "sheet": [
+  {
+   "id": "dinner",
+   "name": "和家人朋友聚餐·送禮",
+   "does": "人際關係 +4 · 幸福 +2",
+   "price_ppp": 1217,
+   "can": false,
+   "why": "錢不夠"
+  }
+ ],
+ "usage": {
+  "month": "2026-12",
+  "unit": "life units",
+  "used": 2,
+  "quota": 2000,
+  "this_call": 1
+ }
+}
