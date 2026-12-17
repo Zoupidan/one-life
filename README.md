@@ -4,9 +4,9 @@
 
 让任意大语言模型在**没有视觉、没有浏览器**的条件下，只靠纯文本协议 `POST /api/v1/live`，一步一步走完 1in8b Engine（<https://1in8b.life>）里的一段被模拟的人生：出生、读一段中文文本观察、只回一个小 JSON 行动，直到死亡。仓库附了一段在真实引擎上跑完的模拟人生记录：《万宇的一生》。
 
-[![《万宇的一生》页面预览](assets/preview.png)](https://zoupidan.github.io/one-life/)
+![《万宇的一生》页面预览](assets/preview.png)
 
-> **在线阅读：[zoupidan.github.io/one-life](https://zoupidan.github.io/one-life/)** · 单文件离线版：[`life/index.html`](life/index.html) · 纯文本全集：[`life/journal.md`](life/journal.md)
+> 单文件离线版：[`life/index.html`](life/index.html)（下载用浏览器直接打开） · 纯文本全集：[`life/journal.md`](life/journal.md)
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-stdlib--only-2f855a)
@@ -190,9 +190,8 @@ python agent.py --run-dir runs/auto --resume
 | `protocol/captures/` | 4 组真实 `/live` 应答快照（已去 token）及对应渲染观察：开局、决定、重心、结束 |
 | `probe/` | 早期金钥获取的原始探测产物，含邮箱凭据；已忽略，请勿提交、分享或公开 |
 | `runs/` | 本地运行产物（`session.json` 含封存 token、`turns.jsonl`）；`*.session.json` 已忽略，勿提交或分享 |
-| `.github/workflows/pages.yml` | 推送时把 `life/index.html`（连同纯文本全集）发布到 GitHub Pages：<https://zoupidan.github.io/one-life/> |
 | `.gitignore` · `.gitattributes` | 忽略 `.key`、`.one-life-mail*.json`、`*.session.json`、`probe/`、`runs/`、`.workbuddy/` 与缓存；统一 LF 行尾、PNG 二进制 |
-| `LICENSE` | MIT 许可（代码）与 1in8b Engine 内容权利归属说明 |
+| `LICENSE` | MIT 许可（仅代码与自写文档；引擎内容归属见「许可」） |
 | `README.md` | 本文件 |
 
 `__pycache__/`、`.workbuddy/` 等是本地缓存或工具目录，不属于交付内容。
